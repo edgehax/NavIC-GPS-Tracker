@@ -59,8 +59,8 @@ void loop() {
                 // Get latitude and longitude
                 float latitude = gps.location.lat();
                 float longitude = gps.location.lng();
-                String  date = gps.date.day() + "/" + gps.date.month();
-                String time = gps.time.hour() + ":" + gps.time.minute();
+                String  date = String(gps.date.day()) + "/" + String(gps.date.month());
+                String time = String(gps.time.hour()) + ":" + String(gps.time.minute());
                 double speedKnots = gps.speed.knots();
                 float  courseDeg = gps.course.deg();
                 double altitudeMts = gps.altitude.meters();
